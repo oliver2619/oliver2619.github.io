@@ -1,4 +1,11 @@
 [{
+    "name": "2 Spaceships",
+    "url": "2-spaceships/index.html",
+    "tags": ["Game", "Mobile", "PC"],
+    "stage": "Release",
+    "description": "2 spaceships in a battle.",
+    "caps": []
+}, {
     "name": "Bullshit Bingo",
     "url": "bsb/index.html",
     "tags": ["Game", "Mobile", "PC"],
